@@ -1,0 +1,71 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora RM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="icon"
+      type="icon"
+      href="{% static 'imagenes/logo.png' %}"
+      class="icon"
+    />
+    <link rel="stylesheet" href="{% static 'css/inicio.css' %}" />
+    <link rel="stylesheet" href="{% static 'css/calculadora_rm.css' %}" />
+    <link rel="stylesheet" href="{% static 'css/base/normalize.css' %}" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+  </head>
+  <div class="container">
+    {% include "layouts/navegacion.html" %}
+
+    <main class="calculator-flex">
+    <form id="rmForm" class="calculator-form panel-card" data-ajax-url="/calculadora_rm/api">
+            {% csrf_token %}
+        <h2>Calculadora de Repetición Máxima (RM)</h2>
+        
+        <div class="form-group">
+            <label for="peso">Peso utilizado (kg):</label>
+            <input type="number" id="peso" required min="0" step="0.5">
+        </div>
+
+        <div class="form-group">
+            <label for="reps">Repeticiones realizadas:</label>
+            <input type="number" id="reps" required min="1" max="15">
+        </div>
+
+        <button type="submit" id="calcular">Calcular RM</button>
+        <p class="warning-text">Los valores son aproximados. Siempre tome los cálculos con precaución y realice aproximaciones conservadoras, especialmente si va a realizar un RM muy bajo. Su seguridad es lo primero.</p>
+    </form>
+
+    <div class="rm-table-container panel-card">
+        <h3>Tabla de Repeticiones</h3>
+        <table id="rmTable" class="rm-table">
+            <thead>
+                <tr>
+                    <th>Repeticiones</th>
+                    <th>Peso (kg)</th>
+                    <th>% del RM</th>
+                </tr>
+            </thead>
+            <tbody>
+            </tbody>
+        </table>
+    </div>
+</main>
+
+    <script src="{% static 'js/repeticiones.js' %}"></script>
+
+{% include "layouts/footer.html" %}
+
+</body>
+</html>

@@ -1,0 +1,332 @@
+.peso-section {
+  background: var(--color-card);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+  text-align: center;
+}
+
+.peso-section h3 {
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+  font-weight: 600;
+  text-align: center;
+  border-bottom: 2px solid var(--color-primary);
+  padding-bottom: 0.5rem;
+}
+
+.peso-input-group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.peso-input-group label {
+  font-weight: 500;
+  color: var(--color-text);
+  min-width: 80px;
+}
+
+.peso-input-group input {
+  width: 100px;
+  padding: 0.75rem;
+  border: 2px solid var(--color-border);
+  border-radius: 8px;
+  text-align: center;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.peso-input-group input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(0, 180, 216, 0.1);
+  outline: none;
+}
+
+.peso-input-group span {
+  color: var(--color-text);
+  font-weight: 500;
+}
+
+.btn-registro-peso {
+  width: 100%;
+  padding: 0.75rem 1.5rem;
+  background: var(--gradient-primary);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 1.5rem;
+}
+
+.btn-registro-peso:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+/* Tabla de comparación de peso */
+.peso-comparison-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.peso-comparison-table th {
+  background: var(--gradient-primary);
+  color: white;
+  padding: 0.75rem;
+  text-align: center;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.peso-comparison-table td {
+  background: white;
+  border: 1px solid var(--color-border);
+  padding: 0.75rem;
+  text-align: center;
+  font-size: 1rem;
+  color: var(--color-text);
+}
+
+.peso-comparison-table tr:hover td {
+  background: var(--color-secondary);
+  transition: all 0.3s ease;
+}
+
+/* Estilo para el cambio de peso */
+.peso-change {
+  font-weight: 600;
+}
+
+.peso-change.positive {
+  color: #2ed573; /* Verde para aumento */
+}
+
+.peso-change.negative {
+  color: #ff4757; /* Rojo para disminución */
+}
+
+.peso-change.neutral {
+  color: var(--color-text);
+}
+.peso-page-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.peso-registro-panel,
+.peso-historial-panel {
+  background: var(--color-card);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: var(--shadow-md);
+  text-align: center;
+}
+
+.peso-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.stat-item {
+  text-align: center;
+  padding: 1rem;
+  background: var(--color-secondary);
+  border-radius: 8px;
+}
+
+.stat-item h4 {
+  margin: 0 0 0.5rem 0;
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.stat-item span {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.peso-filtros {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn-filtro {
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--color-border);
+  background: white;
+  color: var(--color-text);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.btn-filtro:hover,
+.btn-filtro.active {
+  background: var(--color-primary);
+  color: white;
+  border-color: var(--color-primary);
+}
+
+.peso-table-container {
+  max-height: 400px;
+  overflow-y: auto;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.btn-eliminar {
+  background: #ff4757;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-eliminar:hover {
+  background: #ff3838;
+  transform: scale(1.1);
+}
+
+.peso-progreso-visual {
+  background: var(--color-card);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: var(--shadow-md);
+  margin-top: 2rem;
+}
+
+.main-content h1 {
+  text-align: center;
+}
+
+.progreso-chart {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+  background: var(--color-secondary);
+  border-radius: 8px;
+  color: var(--color-text-secondary);
+}
+
+/* Responsive Design */
+/* Mobile First - Estilos base para móvil */
+@media (max-width: 767px) {
+  .peso-page-container {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 0.5rem;
+  }
+
+  .peso-registro-panel,
+  .peso-historial-panel {
+    padding: 1rem;
+  }
+
+  .peso-stats {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .peso-filtros {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .btn-filtro {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.8rem;
+  }
+
+  .peso-table-container {
+    max-height: 300px;
+  }
+
+  .peso-comparison-table th,
+  .peso-comparison-table td {
+    padding: 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  .peso-input-group {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .peso-input-group input {
+    width: 90%;
+  }
+
+  .stat-item {
+    padding: 0.75rem;
+  }
+
+  .stat-item span {
+    font-size: 1.1rem;
+  }
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .peso-page-container {
+    grid-template-columns: 1fr;
+    max-width: 700px;
+    margin: 0 auto;
+    gap: 1.5rem;
+    padding: 1rem;
+  }
+
+  .peso-stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .peso-filtros {
+    justify-content: center;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .peso-page-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    padding: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  .peso-registro-panel,
+  .peso-historial-panel {
+    padding: 2rem;
+  }
+
+  .peso-stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .peso-input-group input {
+    width: 120px;
+  }
+}
